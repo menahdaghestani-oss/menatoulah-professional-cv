@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="السيرة المهنية لمنةالله همام داغستاني في خدمة العملاء وتنسيق صالونات التجميل والعناية بالبشرة.">
+  <title>منةالله همام داغستاني | السيرة الذاتية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --burgundy: #67253f;
+      --burgundy-dark: #48182d;
+      --gold: #c7a36d;
+      --cream: #f8f5f1;
+      --ink: #30292b;
+      --muted: #75696b;
+      --white: #ffffff;
+      --blush: #f3e9e7;
+      --line: #e8dfd9;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: "Cairo", sans-serif;
+      background:
+        radial-gradient(circle at 90% 10%, rgba(199, 163, 109, .12), transparent 22rem),
+        var(--cream);
+      color: var(--ink);
+      line-height: 1.85;
+    }
+
+    a { color: inherit; }
+
+    .page-shell {
+      max-width: 1120px;
+      margin: 28px auto;
+      background: var(--white);
+      border: 1px solid rgba(103, 37, 63, .08);
+      border-radius: 24px;
+      box-shadow: 0 18px 60px rgba(72, 24, 45, .10);
+      overflow: hidden;
+    }
+
+    .hero {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      align-items: center;
+      gap: 32px;
+      min-height: 270px;
+      padding: 54px clamp(28px, 7vw, 76px);
+      overflow: hidden;
+      color: var(--white);
+      background:
+        linear-gradient(120deg, rgba(72, 24, 45, .96), rgba(103, 37, 63, .88)),
+        repeating-linear-gradient(135deg, transparent 0 18px, rgba(255,255,255,.025) 18px 19px);
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 230px;
+      height: 230px;
+      left: -100px;
+      bottom: -160px;
+      border: 28px solid rgba(199, 163, 109, .20);
+      border-radius: 50%;
+    }
+
+    .hero-content { position: relative; z-index: 1; }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 10px;
+      color: #e9d5b4;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .4px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(34px, 5vw, 52px);
+      line-height: 1.25;
+    }
+
+    .hero-role {
+      max-width: 650px;
+      margin: 12px 0 0;
+      color: #f5eae6;
+      font-size: clamp(17px, 2vw, 20px);
+    }
+
+    .monogram {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      width: 150px;
+      height: 150px;
+      place-items: center;
+      border: 1px solid rgba(233, 213, 180, .65);
+      border-radius: 50%;
+      background: rgba(255, 255, 255, .06);
+      color: #f1deb9;
+      font-size: 58px;
+      font-weight: 800;
+      box-shadow: 0 0 0 10px rgba(255, 255, 255, .03);
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .contact-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border: 1px solid rgba(255, 255, 255, .22);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .10);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      transition: .2s ease;
+    }
+
+    .contact-button:hover,
+    .contact-button:focus-visible {
+      background: var(--gold);
+      border-color: var(--gold);
+      color: var(--burgundy-dark);
+      transform: translateY(-2px);
+      outline: none;
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 0;
+    }
+
+    aside {
+      padding: 38px 28px;
+      border-left: 1px solid var(--line);
+      background: #fcfaf8;
+    }
+
+    main { min-width: 0; }
+
+    section {
+      padding: 34px clamp(28px, 5vw, 52px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    section:last-child { border-bottom: 0; }
+
+    h2 {
+      position: relative;
+      margin: 0 0 18px;
+      color: var(--burgundy);
+      font-size: 22px;
+      line-height: 1.4;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 5px;
+      height: 18px;
+      margin-left: 10px;
+      border-radius: 999px;
+      vertical-align: -2px;
+      background: var(--gold);
+    }
+
+    p { margin: 0 0 9px; }
+
+    ul {
+      margin: 0;
+      padding-right: 20px;
+    }
+
+    li { margin: 8px 0; }
+
+    li::marker { color: var(--gold); }
+
+    .profile-text {
+      color: #51484a;
+      font-size: 16px;
+    }
+
+    .contact-list,
+    .language-list,
+    .info-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .contact-list li,
+    .info-list li {
+      margin: 0 0 14px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .contact-list li:last-child,
+    .info-list li:last-child { border-bottom: 0; }
+
+    .label {
+      display: block;
+      margin-bottom: 3px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .contact-list a {
+      color: var(--burgundy);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .language-list li {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .level {
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .tag-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 7px 13px;
+      border: 1px solid #eaded8;
+      border-radius: 999px;
+      background: var(--blush);
+      color: var(--burgundy);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    footer {
+      padding: 20px;
+      border-top: 1px solid var(--line);
+      background: #fbf8f5;
+      color: var(--muted);
+      text-align: center;
+      font-size: 13px;
+    }
+
+    @media (max-width: 800px) {
+      .page-shell {
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+      }
+
+      .hero {
+        grid-template-columns: 1fr;
+        padding: 40px 24px;
+      }
+
+      .monogram {
+        position: absolute;
+        top: 24px;
+        left: 24px;
+        width: 68px;
+        height: 68px;
+        font-size: 28px;
+      }
+
+      .hero-content { padding-top: 82px; }
+
+      .layout { grid-template-columns: 1fr; }
+
+      aside {
+        border-left: 0;
+        border-bottom: 1px solid var(--line);
+      }
+
+      aside section { padding: 24px 28px; }
+    }
+
+    @media print {
+      @page { margin: 12mm; }
+
+      body { background: var(--white); }
+
+      .page-shell {
+        max-width: none;
+        margin: 0;
+        border: 0;
+        box-shadow: none;
+      }
+
+      .hero { min-height: 190px; }
+
+      .contact-button { color: var(--white); }
+
+      section { break-inside: avoid; }
+
+      footer { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">السيرة المهنية</span>
+        <h1>منةالله همام داغستاني</h1>
+        <p class="hero-role">خدمة العملاء | تنسيق وإشراف صالونات التجميل</p>
+        <nav class="contact-bar" aria-label="معلومات التواصل">
+          <a class="contact-button" href="tel:+966549488214" aria-label="الاتصال برقم 0549488214">
+            <span aria-hidden="true">☎</span> 0549488214
+          </a>
+          <a class="contact-button" href="https://wa.me/966549488214" target="_blank" rel="noopener noreferrer">
+            <span aria-hidden="true">◉</span> واتساب
+          </a>
+        </nav>
+      </div>
+      <div class="monogram" aria-hidden="true">م.د</div>
+    </header>
+
+    <div class="layout">
+      <aside aria-label="معلومات جانبية">
+        <section>
+          <h2>بيانات التواصل</h2>
+          <ul class="contact-list">
+            <li>
+              <span class="label">رقم الجوال</span>
+              <a href="tel:+966549488214" dir="ltr">0549488214</a>
+            </li>
+            <li>
+              <span class="label">مكان الإقامة</span>
+              بريدة – حي الخليج، السعودية
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>اللغات</h2>
+          <ul class="language-list">
+            <li><strong>العربية</strong><span class="level">اللغة الأم</span></li>
+            <li><strong>الإنجليزية</strong><span class="level">متوسط</span></li>
+          </ul>
+        </section>
+      </aside>
+
+      <main>
+        <section>
+          <h2>الملف المهني</h2>
+          <p class="profile-text">
+            أمتلك خبرة متنوعة في مجال التجميل والعناية بالبشرة وخدمة العملاء والتعامل المباشر معهم، إلى جانب خبرة في التعليم والتنسيق وإدارة الأعمال. أتميز بمهارات التواصل والتنظيم والقدرة على فهم احتياجات العملاء وتقديم تجربة احترافية ومميزة لهم. وأسعى للعمل في مجال خدمة العملاء والإشراف في صالونات ومراكز التجميل.
+          </p>
+        </section>
+
+        <section>
+          <h2>الخبرات العملية</h2>
+          <ul>
+            <li>خبرة في مجال التجميل غير الجراحي والعناية بالبشرة.</li>
+            <li>العمل في عيادات الجلدية والتجميل وتقديم خدمات العناية بالبشرة.</li>
+            <li>خبرة في العمل الحر والتعامل المباشر مع العملاء.</li>
+            <li>خبرة ثلاث سنوات في مجال التعليم والتواصل مع الطلاب وأولياء الأمور.</li>
+            <li>خبرة في المبيعات والتنسيق والتعامل مع العملاء وإدارة الأعمال.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>المؤهلات العلمية والتدريبية</h2>
+          <ul>
+            <li>بكالوريوس علم البيانات والذكاء الاصطناعي – جامعة الإسلامية في منيسوتا، دراسة حالية.</li>
+            <li>دبلوم التمريض ورعاية المرضى.</li>
+            <li>دبلوم التجميل غير الجراحي.</li>
+            <li>شهادات تدريبية في طب الطوارئ والإسعافات الأولية.</li>
+            <li>تدريب في المهارات السريرية والخياطة الجراحية.</li>
+          </ul>
+        </section>
+
+        <section>
+          <h2>المهارات المهنية</h2>
+          <div class="tag-grid">
+            <span class="tag">خدمة العملاء</span>
+            <span class="tag">التواصل الفعال</span>
+            <span class="tag">تنسيق المواعيد</span>
+            <span class="tag">متابعة العملاء</span>
+            <span class="tag">المبيعات</span>
+            <span class="tag">التنسيق والتنظيم</span>
+            <span class="tag">التجميل والعناية بالبشرة</span>
+            <span class="tag">حل المشكلات</span>
+            <span class="tag">العمل ضمن فريق</span>
+            <span class="tag">مهارات الحاسوب الأساسية</span>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <footer>© 2026 منةالله همام داغستاني — السيرة الذاتية</footer>
+  </div>
+</body>
+</html>
